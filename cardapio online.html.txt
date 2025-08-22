@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Valentino Confeitaria & Cafeteria</title>
+  <style>
+    body {
+      font-family: 'Georgia', serif;
+      margin: 0;
+      padding: 0;
+      background: #f6f2ec;
+      color: #2f2f2f;
+    }
+    header {
+      text-align: center;
+      padding: 30px 20px;
+      background: linear-gradient(90deg, #d4b08c, #b08968);
+      color: #fff;
+    }
+    header h1 {
+      margin: 0;
+      font-size: 2rem;
+      font-weight: bold;
+      color: #fff;
+    }
+    .menu-section {
+      padding: 25px;
+      max-width: 800px;
+      margin: auto;
+    }
+    .menu-category {
+      margin-bottom: 30px;
+    }
+    .menu-category h2 {
+      font-size: 1.6rem;
+      border-left: 6px solid #6b8e23;
+      padding-left: 10px;
+      margin-bottom: 15px;
+      color: #6b8e23;
+      font-weight: bold;
+    }
+    .menu-item {
+      margin-bottom: 20px;
+    }
+    .menu-item h3 {
+      margin: 0;
+      font-size: 1.2rem;
+      color: #b08968;
+      font-weight: bold;
+    }
+    .menu-item p {
+      margin: 5px 0 0;
+      font-size: 1rem;
+      color: #333;
+    }
+    footer {
+      text-align: center;
+      padding: 20px;
+      background: #333;
+      color: #fff;
+      font-size: 0.9rem;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <img src="https://i.imgur.com/7aZ3Zzq.png" alt="Logo Valentino">
+    <h1>Valentino Confeitaria & Cafeteria</h1>
+  </header>
+
+  <section class="menu-section">
+    <div class="menu-category">
+      <h2>Lanches</h2>
+      <div class="menu-item">
+        <h3>Sanduíche Gourmet</h3>
+        <p>Pão fatiado acompanhado de presunto parma, queijo prato, tomate e alface.</p>
+      </div>
+      <div class="menu-item">
+        <h3>Tapioca</h3>
+        <p>Tapioca com queijo de mussarela de búfala, tomate seco, finalizado com manjericão.</p>
+      </div>
+    </div>
+
+    <div class="menu-category">
+      <h2>Doces</h2>
+      <div class="menu-item">
+        <h3>Brownie & Cream</h3>
+        <p>Brownie de chocolate nobre, acompanhado de brigadeiro branco, geleias de frutas vermelhas e sorvete de creme.</p>
+      </div>
+      <div class="menu-item">
+        <h3>Morangos & Belga</h3>
+        <p>Morangos acompanhados com brigadeiro de chocolate belga.</p>
+      </div>
+        <div class="menu-item">
+        <h3>Cartola</h3>
+        <p>Banana frita, com camada de queijo mussarela, finalizado com chocolate ao leite derretido.</p>
+      </div>
+      <div clas
+    </div>
+  </section>
+
+  <footer>
+    <p>📍 Valentino Confeitaria & Cafeteria</p>
+    <p>Siga-nos nas redes sociais</p>
+  </footer>
+</body>
+</html>
